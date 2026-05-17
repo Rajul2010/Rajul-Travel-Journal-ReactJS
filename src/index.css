@@ -1,0 +1,169 @@
+html,
+body {
+  margin: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+/**Header.jsx**/
+header {
+  background: #f55a5a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  height: 55px;
+  gap: 7px;
+}
+
+header img {
+  width: 24px;
+}
+header p {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/** Entry.jsx**/
+
+.container {
+  margin: 45px 40px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgb(232, 230, 230);
+}
+
+.journal-entry {
+  display: flex;
+}
+.main-image-container {
+  width: 125px;
+  height: 168px;
+  overflow: hidden;
+  border-radius: 5px;
+  flex-shrink: 0;
+  margin-right: 19px;
+}
+.main-image {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.marker {
+  width: 7px;
+  margin-right: 10px;
+}
+.country {
+  color: #2b283a;
+  letter-spacing: 10%;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  margin-right: 12px;
+}
+
+.info-container a {
+  color: #2b283a;
+  font-size: 0.7rem;
+}
+
+.info-container a:visited {
+  color: #3e3d41;
+}
+
+.entry-title {
+  margin-top: 7px;
+  margin-bottom: 17px;
+}
+
+.dates {
+  font-weight: bold;
+}
+
+.text {
+  line-height: 1.7;
+  font-size: 1rem;
+  color: #2b283a;
+  display: -webkit-box;
+  line-clamp: 3;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-align: justify;
+}
+/* ========================= */
+/* Tablet */
+/* ========================= */
+
+@media (max-width: 900px) {
+  .main-image-container {
+    width: 180px;
+    height: 240px;
+  }
+
+  .entry-title {
+    font-size: 1.7rem;
+  }
+
+  .text {
+    font-size: 0.95rem;
+  }
+}
+
+/* ========================= */
+/* Mobile */
+/* ========================= */
+
+@media (max-width: 650px) {
+  .journal-entry {
+    flex-direction: column;
+  }
+
+  .main-image-container {
+    width: 100%;
+    height: 260px;
+  }
+
+  .entry-title {
+    font-size: 1.5rem;
+  }
+
+  .container {
+    padding: 25px 18px;
+  }
+
+  .text {
+    text-align: left;
+    display: block;
+    overflow: visible;
+    -webkit-line-clamp: unset;
+  }
+}
+
+/* ========================= */
+/* Small Mobile */
+/* ========================= */
+
+@media (max-width: 400px) {
+  header p {
+    font-size: 0.85rem;
+  }
+
+  .country,
+  .info-container a {
+    font-size: 0.7rem;
+  }
+
+  .entry-title {
+    font-size: 1.3rem;
+  }
+
+  .text {
+    font-size: 0.9rem;
+  }
+
+  .main-image-container {
+    height: 220px;
+  }
+}
