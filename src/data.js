@@ -2,7 +2,7 @@ export default [
   {
     id: 1,
     img: {
-      src: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTWV2HZAE4ohmuydkueNtzGHX69MN-LZLV1ipiQJ75Yi7K8jGIrqPksXLx9Xe1JWfEu92AJbjxoK1vOUNPkb5I5SUA&s=19",
+      src: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQfTIJKG5hnoyXV65EOt0ofvS06MEC9PF82k_6w9Zy9DVL1BQnSeNi9fsyolMnAr7IDftLIUGv7mufLeRoEuPXsseB6&s=19",
       alt: "Palitana Temples",
     },
     title: "Palitanaji",
